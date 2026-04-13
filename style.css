@@ -1,0 +1,211 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Roboto", sans-serif;
+}
+ul,ol{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+                /* header start */
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 158px;
+    position: relative;
+    position: sticky;
+    top: 20px;
+}
+header a{
+    color: #1F2E35CC;
+
+}
+.nav-list{
+    display: flex;
+    gap: 50px;
+}
+.img{
+    width: 13px;
+    height: 9px;
+}
+.img2{
+    width: 20px;
+    height: 18px;
+}
+.img3{
+    width: 23px;
+    height: 23px;
+}
+.img4{
+    width: 16px;
+    height: 16px;
+}
+.img{
+    width: 13px;
+    height: 9px;
+}
+.logo-img{
+    width: 119px;
+    height: 56px;
+}
+.header-imglar{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+                /* header finish */
+
+                /* Technology section start            */
+.Technology{
+    display: flex;
+    /* align-items: center; */
+    justify-content: space-between;
+    padding: 125px 158px;
+}
+.left h1{
+    font-size: 45px;
+    color: #1F2E35;
+}
+.left span{
+    color: #EE4248;
+}
+.left p{
+    font-size: 20px;
+    color: #30444E;
+    padding-top: 25px;
+}
+.left button{
+    width: 162px;
+    height: 54px;
+    background-color: #EE4248;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-top: 29px;
+    text-align: center;
+}
+.left{
+    padding-top: 20px;
+}
+.right img{
+    width: 563px;
+    height: 362px;
+}
+                /* Technology section finish */
+
+
+                /* Dwidasa section start*/
+.Dwidsada{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 58px 195px;
+    background-color: #F6F6F6;
+}
+.Dwidsada-img img{
+    width: 454px;
+    height: 472px;
+}
+.Dwidsada-text h1{
+    font-size: 32px;
+    color: #1F2E35;
+}
+.Dwidsada-text span{
+    color: #EE4248;
+}
+.Dwidsada-text p{
+    color: #30444E;
+    font-size: 18px;
+    padding-top: 29px;
+}
+.Dwidsada-text{
+    padding-top: 60px;
+}
+                /* Dwidasa section finish */
+
+                /* product section start */
+.Product h1{
+    text-align: center;
+    font-size: 32px;
+    color: #1F2E35;
+    padding-top: 116px;
+}
+.our0{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 17px 175px;
+}
+.Product img{
+    width: 100px;
+    height: 100px;
+}
+.Product h2{
+    color:#EE4248;
+    font-size: 28px;
+    padding-top: 15px;
+}
+.Product p{
+    font-size: 18px;
+    color: #1F2E35;
+    padding-top: 16px;
+}
+.Product button{
+    width: 120px;
+    height: 42px;
+    background-color: #EE4248;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-top: 16px;
+    text-align: center;
+}
+                /* product section finish */
+
+                /* contact section start  */
+.contact{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 87px 157px;
+    padding-right: 492px;
+}
+.contact img{
+    width: 120px;
+    height: 56px;
+}
+.contact h2{
+    font-size: 18px;
+    color: #1F2E35;
+    padding-top: 10px;
+}
+.contact p{
+    color: #1F2E35;
+    padding-top: 8px;
+}
+.contact h1{
+    font-size: 25px;
+    color: #1F2E35;
+}
+.p{
+    margin-top: 17px;
+}
+                /* contact section finish */
+
+                    /* footer start*/
+footer a{
+    color: white;
+
+}
+footer{
+    background-color: #EE4248;
+    text-align: center;
+    padding: 22px 0px;
+}
+                    /* footer finish */
