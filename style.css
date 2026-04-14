@@ -3,8 +3,9 @@
     margin: 0;
     box-sizing: border-box;
 }
-body{
+body header,.Technology,.Product,.contact{
     font-family: "Roboto", sans-serif;
+    background-color: white;
 }
 ul,ol{
     list-style: none;
@@ -14,18 +15,22 @@ a{
 }
                 /* header start */
 header{
+    width: 100%;
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding: 22px 158px;
     position: relative;
-    position: sticky;
+    position: fixed;
     top: 20px;
+
+    border-bottom: 1px solid gray;
 }
 header a{
     color: #1F2E35CC;
 
 }
+
 .nav-list{
     display: flex;
     gap: 50px;
@@ -66,7 +71,7 @@ header a{
     display: flex;
     /* align-items: center; */
     justify-content: space-between;
-    padding: 125px 158px;
+    padding: 155px 158px;
 }
 .left h1{
     font-size: 45px;
